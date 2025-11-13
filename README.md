@@ -2,7 +2,7 @@
 
 **🎧 Dicas e feitiços do mundo das telas**
 
-![Capa do Podcast Magos da Interface](2e31fc79-9c7a-4ddf-9a1e-12335b7632d2.png)
+<p align="center"> <img src="./img/Magos da Interface.png" width="300"/> </p>
 
 Um podcast divertido e acessível que transforma temas técnicos do front-end em algo mágico e leve.  
 Cada episódio é como uma nova “poção de conhecimento”, com dicas práticas, boas risadas e referências nerds.
