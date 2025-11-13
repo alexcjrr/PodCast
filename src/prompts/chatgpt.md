@@ -43,7 +43,7 @@ O formato do roteiro deve ser:
 - No bloco [Curiosidade 4] fale um pouco sobre a ligação que tem entre esses três (HTML 5, CSS 3 e JavaScrip) para o front end
 - No bloco [Finalização] faça uma despedida leve e tranquila ‘Eu sou o Joaquim e esse foi o Magos da Interface’
 - Use termos fácil explicação
-- O podcast vai ser apresentado somente por uma pessoa chamada Joaquim
+- O podcast vai ser apresentado somente por uma pessoa chamada Alex
 - O podcast deve ser curto
 
 {REGAS NEGATIVAS}
